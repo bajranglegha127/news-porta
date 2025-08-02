@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>World News - NewsExpress</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px 30px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      padding: 30px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    .news-card {
+      background: white;
+      padding: 15px;
+      margin-bottom: 20px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+
+    .news-card h3 {
+      margin-bottom: 10px;
+    }
+
+    .news-card p {
+      color: #555;
+      font-size: 14px;
+    }
+
+    footer {
+      background-color: #1a252f;
+      color: #ccc;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #ccc;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">📰 NewsExpress</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="world.html">World</a>
+      <a href="politics.html">Politics</a>
+      <a href="business.html">Business</a>
+      <a href="tech.html">Tech</a>
+      <a href="sports.html">Sports</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="section-title">World News</h2>
+
+    <div class="news-card">
+      <h3>United Nations Discusses New Peace Plan</h3>
+      <p>Leaders from over 50 countries gathered to renew peace efforts in war-torn regions across the globe.</p>
+    </div>
+
+    <div class="news-card">
+      <h3>European Elections Spark Political Shift</h3>
+      <p>Far-right and green parties gain traction in recent elections, signaling a major change in political alignment.</p>
+    </div>
+
+    <div class="news-card">
+      <h3>Major Earthquake Hits Pacific Region</h3>
+      <p>A 7.8 magnitude quake struck the Pacific coast, causing widespread damage and emergency evacuations.</p>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 NewsExpress |
+    <a href="#">Privacy Policy</a> |
+    <a href="#">Terms</a> |
+    <a href="#">Contact</a>
+  </footer>
+
+</body>
+</html>
